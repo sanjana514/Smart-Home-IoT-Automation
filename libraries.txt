@@ -1,0 +1,4 @@
+LiquidCrystal I2C
+PubSubClient
+dhtESP32-rmt
+DHT sensor library for ESPx
