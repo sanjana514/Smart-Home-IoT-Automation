@@ -54,18 +54,6 @@ The project simulation was downloaded from Wokwi.
 - ThingsBoard Cloud
 - Wokwi Simulator
 
-## Repository Structure
-
-```text
-smart-home-iot-automation/
-├── README.md
-├── code/
-│   └── smart_home_automation.ino
-├── screenshots/
-└── docs/
-    └── Smart_Home_IoT_Report.pdf
-```
-
 ## Project Purpose
 
 This project demonstrates how IoT technology can be used to monitor home environments, automate basic actions, and visualize real-time sensor data through a cloud platform.
